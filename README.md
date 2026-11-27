@@ -67,7 +67,7 @@ run_demo.py                  end-to-end run -> reports/
 Need a backtest built, reviewed or converted to a bot?
 
 - Kmong: https://kmong.com/gig/779462
-- Upwork: `<UPWORK_PROFILE_URL>`
+- Upwork: `https://www.upwork.com/freelancers/~015df1298c55b4187e`
 
 ## License
 
@@ -88,4 +88,4 @@ MIT. See [LICENSE](LICENSE).
 - **데이터**: 기하 브라운 운동(GBM)으로 만든 합성 가격만 씁니다. 실제 시세는 들어 있지 않습니다.
 - **실행**: `python -m pytest` 다음 `python run_demo.py`를 실행하면 `reports/`에 그림 3장과 report.md가 생깁니다.
 
-문의: 크몽 https://kmong.com/gig/779462 · Upwork `<UPWORK_PROFILE_URL>`
+문의: 크몽 https://kmong.com/gig/779462 · Upwork `https://www.upwork.com/freelancers/~015df1298c55b4187e`
